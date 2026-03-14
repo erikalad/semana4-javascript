@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicios - Variables en JavaScript</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="ejercicios.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Ejercicios de Variables</h1>
+        <p class="subtitle">Practicá creando y usando variables. Abrí la consola (F12 o clic derecho → Inspeccionar → Console) para probar tu código.</p>
+
+        <!-- Ejercicio 1 -->
+        <section class="card">
+            <h2>Ejercicio 1: Variable con tu nombre</h2>
+            <div class="ejercicio">
+                <h3>Consigna</h3>
+                <p>Creá una variable llamada <code>miNombre</code> que guarde tu nombre como texto.</p>
+                <button class="btn-ver" onclick="toggleSolucion(1)">Ver solución</button>
+                <pre class="solucion" id="sol1">var miNombre = "Malena";</pre>
+            </div>
+        </section>
+
+        <!-- Ejercicio 2 -->
+        <section class="card">
+            <h2>Ejercicio 2: Variable con un número</h2>
+            <div class="ejercicio">
+                <h3>Consigna</h3>
+                <p>Creá una variable llamada <code>miEdad</code> que guarde tu edad (un número, sin comillas).</p>
+                <button class="btn-ver" onclick="toggleSolucion(2)">Ver solución</button>
+                <pre class="solucion" id="sol2">var miEdad = 25;</pre>
+            </div>
+        </section>
+
+        <!-- Ejercicio 3 -->
+        <section class="card">
+            <h2>Ejercicio 3: Variable de sí o no</h2>
+            <div class="ejercicio">
+                <h3>Consigna</h3>
+                <p>Creá una variable llamada <code>meGustaProgramar</code> que diga si te gusta programar. Usá <code>true</code> o <code>false</code>.</p>
+                <button class="btn-ver" onclick="toggleSolucion(3)">Ver solución</button>
+                <pre class="solucion" id="sol3">var meGustaProgramar = true;</pre>
+            </div>
+        </section>
+
+        <!-- Ejercicio 4 -->
+        <section class="card">
+            <h2>Ejercicio 4: Cambiar el valor</h2>
+            <div class="ejercicio">
+                <h3>Consigna</h3>
+                <p>Creá una variable <code>contador</code> que empiece en 0. Luego sumale 5. ¿Cuánto vale ahora?</p>
+                <button class="btn-ver" onclick="toggleSolucion(4)">Ver solución</button>
+                <pre class="solucion" id="sol4">var contador = 0;
+contador = contador + 5;  // ahora vale 5</pre>
+            </div>
+        </section>
+
+        <!-- Ejercicio 5 -->
+        <section class="card">
+            <h2>Ejercicio 5: Variable con lista vacía</h2>
+            <div class="ejercicio">
+                <h3>Consigna</h3>
+                <p>Creá una variable llamada <code>misFrutas</code> que sea una lista vacía (usá <code>[]</code>).</p>
+                <button class="btn-ver" onclick="toggleSolucion(5)">Ver solución</button>
+                <pre class="solucion" id="sol5">var misFrutas = [];</pre>
+            </div>
+        </section>
+
+        <!-- Ejercicio 6 -->
+        <section class="card">
+            <h2>Ejercicio 6: Variable con varios textos en lista</h2>
+            <div class="ejercicio">
+                <h3>Consigna</h3>
+                <p>Creá una variable <code>colores</code> que tenga una lista con 3 colores: "rojo", "azul" y "verde".</p>
+                <button class="btn-ver" onclick="toggleSolucion(6)">Ver solución</button>
+                <pre class="solucion" id="sol6">var colores = ["rojo", "azul", "verde"];</pre>
+            </div>
+        </section>
+
+        <!-- Ejercicio 7 -->
+        <section class="card">
+            <h2>Ejercicio 7: Usar una variable</h2>
+            <div class="ejercicio">
+                <h3>Consigna</h3>
+                <p>Creá una variable <code>saludo</code> con el texto "Hola". Luego creá otra variable <code>mensaje</code> que una <code>saludo</code> + " mundo" (usá el signo + para unir textos).</p>
+                <button class="btn-ver" onclick="toggleSolucion(7)">Ver solución</button>
+                <pre class="solucion" id="sol7">var saludo = "Hola";
+var mensaje = saludo + " mundo";  // mensaje vale "Hola mundo"</pre>
+            </div>
+        </section>
+
+        <!-- Ejercicio 8 -->
+        <section class="card">
+            <h2>Ejercicio 8: Variable que cambia</h2>
+            <div class="ejercicio">
+                <h3>Consigna</h3>
+                <p>Creá una variable <code>dia</code> con el valor "lunes". Después cambiá su valor a "martes".</p>
+                <button class="btn-ver" onclick="toggleSolucion(8)">Ver solución</button>
+                <pre class="solucion" id="sol8">var dia = "lunes";
+dia = "martes";  // ahora dia vale "martes"</pre>
+            </div>
+        </section>
+
+        <!-- Ejercicio 9 -->
+        <section class="card">
+            <h2>Ejercicio 9: Sacar un elemento de la lista</h2>
+            <div class="ejercicio">
+                <h3>Consigna</h3>
+                <p>Creá una variable <code>frutas</code> con ["manzana", "banana", "naranja"]. Luego creá otra variable <code>primera</code> que guarde el primer elemento (posición 0).</p>
+                <button class="btn-ver" onclick="toggleSolucion(9)">Ver solución</button>
+                <pre class="solucion" id="sol9">var frutas = ["manzana", "banana", "naranja"];
+var primera = frutas[0];  // "manzana"</pre>
+            </div>
+        </section>
+
+        <!-- Ejercicio 10 -->
+        <section class="card">
+            <h2>Ejercicio 10: Sumar dos variables</h2>
+            <div class="ejercicio">
+                <h3>Consigna</h3>
+                <p>Creá <code>precioA</code> = 100 y <code>precioB</code> = 50. Luego creá <code>total</code> que sea la suma de las dos.</p>
+                <button class="btn-ver" onclick="toggleSolucion(10)">Ver solución</button>
+                <pre class="solucion" id="sol10">var precioA = 100;
+var precioB = 50;
+var total = precioA + precioB;  // 150</pre>
+            </div>
+        </section>
+
+        <!-- Ejercicio 11 -->
+        <section class="card">
+            <h2>Ejercicio 11: Restar con variables</h2>
+            <div class="ejercicio">
+                <h3>Consigna</h3>
+                <p>Creá <code>dineroInicial</code> = 200 y <code>gasto</code> = 75. Creá <code>sobrante</code> que sea el dinero que queda.</p>
+                <button class="btn-ver" onclick="toggleSolucion(11)">Ver solución</button>
+                <pre class="solucion" id="sol11">var dineroInicial = 200;
+var gasto = 75;
+var sobrante = dineroInicial - gasto;  // 125</pre>
+            </div>
+        </section>
+
+        <!-- Ejercicio 12 -->
+        <section class="card">
+            <h2>Ejercicio 12: Variable con números en lista</h2>
+            <div class="ejercicio">
+                <h3>Consigna</h3>
+                <p>Creá una variable <code>temperaturas</code> con una lista de 3 números: 22, 18 y 25.</p>
+                <button class="btn-ver" onclick="toggleSolucion(12)">Ver solución</button>
+                <pre class="solucion" id="sol12">var temperaturas = [22, 18, 25];</pre>
+            </div>
+        </section>
+
+        <!-- Ejercicio 13 -->
+        <section class="card">
+            <h2>Ejercicio 13: Unir nombre y apellido</h2>
+            <div class="ejercicio">
+                <h3>Consigna</h3>
+                <p>Creá <code>nombre</code> = "Ana" y <code>apellido</code> = "García". Creá <code>nombreCompleto</code> que una ambos con un espacio en el medio.</p>
+                <button class="btn-ver" onclick="toggleSolucion(13)">Ver solución</button>
+                <pre class="solucion" id="sol13">var nombre = "Ana";
+var apellido = "García";
+var nombreCompleto = nombre + " " + apellido;  // "Ana García"</pre>
+            </div>
+        </section>
+
+        <!-- Ejercicio 14 -->
+        <section class="card">
+            <h2>Ejercicio 14: Invertir el valor (true ↔ false)</h2>
+            <div class="ejercicio">
+                <h3>Consigna</h3>
+                <p>Creá <code>luzPrendida</code> = true. Luego cambiá su valor al contrario (si era true que sea false, y al revés). Usá el signo <code>!</code>.</p>
+                <button class="btn-ver" onclick="toggleSolucion(14)">Ver solución</button>
+                <pre class="solucion" id="sol14">var luzPrendida = true;
+luzPrendida = !luzPrendida;  // ahora es false</pre>
+            </div>
+        </section>
+
+        <!-- Ejercicio 15 -->
+        <section class="card">
+            <h2>Ejercicio 15: Cantidad de elementos en una lista</h2>
+            <div class="ejercicio">
+                <h3>Consigna</h3>
+                <p>Creá <code>mascotas</code> = ["perro", "gato", "hamster"]. Creá una variable <code>cantidad</code> que guarde cuántos elementos tiene la lista (usá <code>.length</code>).</p>
+                <button class="btn-ver" onclick="toggleSolucion(15)">Ver solución</button>
+                <pre class="solucion" id="sol15">var mascotas = ["perro", "gato", "hamster"];
+var cantidad = mascotas.length;  // 3</pre>
+            </div>
+        </section>
+
+        <!-- Ejercicio 16 -->
+        <section class="card">
+            <h2>Ejercicio 16: Multiplicar</h2>
+            <div class="ejercicio">
+                <h3>Consigna</h3>
+                <p>Creá <code>precioUnitario</code> = 10 y <code>cantidad</code> = 4. Creá <code>totalAPagar</code> que sea el precio por la cantidad.</p>
+                <button class="btn-ver" onclick="toggleSolucion(16)">Ver solución</button>
+                <pre class="solucion" id="sol16">var precioUnitario = 10;
+var cantidad = 4;
+var totalAPagar = precioUnitario * cantidad;  // 40</pre>
+            </div>
+        </section>
+
+        <a href="index.html" class="nav-link">← Volver</a>
+        <a href="ejercicios-frontend.html" class="nav-link">Ejercicios frontend →</a>
+    </div>
+
+    <script src="ejercicios.js"></script>
+</body>
+</html>

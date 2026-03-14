@@ -134,6 +134,10 @@ code {
     height: 40px;
 }
 
+.icono-oculto {
+    display: none;
+}
+
 .contador-controls {
     display: flex;
     align-items: center;
@@ -296,4 +300,18 @@ input[type="text"]:focus {
 
 .resultado-animo span {
     font-weight: 600;
+}
+
+/* Enlaces de navegación (compartidos) */
+.nav-link {
+    display: inline-block;
+    margin-top: 0.5rem;
+    margin-right: 1rem;
+    color: #3D8A5A;
+    text-decoration: none;
+    font-size: 0.875rem;
+}
+
+.nav-link:hover {
+    text-decoration: underline;
 }

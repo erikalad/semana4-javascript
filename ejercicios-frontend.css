@@ -1,0 +1,128 @@
+/* Estilos para la página de ejercicios de frontend */
+
+.ejercicio {
+    background: #FAFAF8;
+    border-left: 4px solid #3D8A5A;
+    padding: 1rem 1.25rem;
+    margin-bottom: 1rem;
+    border-radius: 0 12px 12px 0;
+}
+
+.ejercicio h3 {
+    color: #1A1918;
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.ejercicio p {
+    color: #6D6C6A;
+    font-size: 0.875rem;
+    margin-bottom: 0.75rem;
+}
+
+.ejercicio code {
+    background: #EDECEA;
+    padding: 0.2rem 0.5rem;
+    border-radius: 6px;
+}
+
+.solucion {
+    background: #C8F0D8;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    font-family: 'Outfit', monospace;
+    font-size: 0.75rem;
+    margin-top: 0.5rem;
+    display: none;
+    white-space: pre-wrap;
+}
+
+.solucion.visible {
+    display: block;
+}
+
+.btn-ver {
+    background: #EDECEA;
+    color: #1A1918;
+    border: none;
+    padding: 0.4rem 0.75rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.8125rem;
+    font-family: 'Outfit', sans-serif;
+    margin-top: 0.25rem;
+}
+
+.btn-ver:hover {
+    background: #E5E4E1;
+}
+
+.demo-box {
+    background: #F0F7F3;
+    border: 1px solid #C8F0D8;
+    border-radius: 12px;
+    padding: 1rem;
+    margin: 1rem 0;
+    min-height: 60px;
+}
+
+.demo-box .btn {
+    margin-right: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.demo-box .opcion-animo {
+    width: auto;
+    padding: 0.5rem 1rem;
+    min-width: 80px;
+    border-radius: 12px;
+}
+
+.demo-box .demo-texto {
+    margin-top: 0.75rem;
+}
+
+.demo-box .demo-resultado {
+    margin-top: 0.75rem;
+    font-size: 0.875rem;
+}
+
+.demo-box .contador-valor {
+    font-size: 1.5rem;
+    font-weight: 700;
+    min-width: 2rem;
+    display: inline-block;
+    text-align: center;
+    color: #3D8A5A;
+}
+
+.demo-box .cuadro-oculto {
+    margin-top: 1rem;
+    padding: 1rem;
+    background: #C8F0D8;
+    border-radius: 8px;
+    display: none;
+}
+
+.demo-box.cuadro-colores,
+.demo-box .cuadro-colores {
+    background: #E8E8E8;
+}
+
+.demo-box .btn-rojo {
+    background: #D08068;
+}
+
+.demo-box .btn-azul {
+    background: #6B8FD4;
+}
+
+.demo-box .lista-items {
+    margin-top: 1rem;
+    padding-left: 1.25rem;
+}
+
+.demo-box .mensaje-validar {
+    margin-top: 0.75rem;
+    color: #6D6C6A;
+}

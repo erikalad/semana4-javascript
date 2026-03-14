@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicios - JavaScript para Frontend</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="ejercicios-frontend.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Ejercicios de JavaScript para Frontend</h1>
+        <p class="subtitle">Completá el código de cada ejercicio en ejercicios-frontend.js. Si no te sale, usá "Ver solución".</p>
+
+        <!-- Ejercicio 1 -->
+        <section class="card">
+            <h2>Ejercicio 1: Cambiar texto al hacer clic</h2>
+            <div class="ejercicio">
+                <h3>Consigna</h3>
+                <p>Hacé que al hacer clic en el botón, el texto de abajo cambie a "¡Hola!". Usá <code>getElementById</code> y <code>onclick</code>.</p>
+                <div class="demo-box">
+                    <button id="btnSaludo" class="btn">Decir hola</button>
+                    <p class="demo-texto">Texto actual: <span id="textoSaludo">(hacé clic en el botón)</span></p>
+                </div>
+                <button class="btn-ver" onclick="toggleSolucion(1)">Ver solución</button>
+                <pre class="solucion" id="sol1">document.getElementById("btnSaludo").onclick = function() {
+  document.getElementById("textoSaludo").innerHTML = "¡Hola!";
+};</pre>
+            </div>
+        </section>
+
+        <!-- Ejercicio 2 -->
+        <section class="card">
+            <h2>Ejercicio 2: Mostrar lo que escribe el usuario</h2>
+            <div class="ejercicio">
+                <h3>Consigna</h3>
+                <p>Cuando la persona escriba en el input y haga clic en "Mostrar", que aparezca abajo lo que escribió. Usá <code>.value</code> para leer el input.</p>
+                <div class="demo-box">
+                    <input type="text" id="inputNombre" placeholder="Escribí tu nombre">
+                    <button id="btnMostrar" class="btn">Mostrar</button>
+                    <p class="demo-resultado">Resultado: <span id="resultadoNombre">—</span></p>
+                </div>
+                <button class="btn-ver" onclick="toggleSolucion(2)">Ver solución</button>
+                <pre class="solucion" id="sol2">document.getElementById("btnMostrar").onclick = function() {
+  var loQueEscribio = document.getElementById("inputNombre").value;
+  document.getElementById("resultadoNombre").innerHTML = loQueEscribio;
+};</pre>
+            </div>
+        </section>
+
+        <!-- Ejercicio 3 -->
+        <section class="card">
+            <h2>Ejercicio 3: Contador con variable</h2>
+            <div class="ejercicio">
+                <h3>Consigna</h3>
+                <p>Creá una variable <code>contador</code> que empiece en 0. Los botones + y − deben sumar y restar, y mostrar el valor en pantalla.</p>
+                <div class="demo-box contador-controls">
+                    <button id="btnMenos" class="btn btn-contador btn-restar">−</button>
+                    <span id="valorContador" class="contador-valor">0</span>
+                    <button id="btnMas" class="btn btn-contador btn-sumar">+</button>
+                </div>
+                <button class="btn-ver" onclick="toggleSolucion(3)">Ver solución</button>
+                <pre class="solucion" id="sol3">var contador = 0;
+
+document.getElementById("btnMas").onclick = function() {
+  contador = contador + 1;
+  document.getElementById("valorContador").innerHTML = contador;
+};
+
+document.getElementById("btnMenos").onclick = function() {
+  contador = contador - 1;
+  document.getElementById("valorContador").innerHTML = contador;
+};</pre>
+            </div>
+        </section>
+
+        <!-- Ejercicio 4 -->
+        <section class="card">
+            <h2>Ejercicio 4: Mostrar u ocultar un elemento</h2>
+            <div class="ejercicio">
+                <h3>Consigna</h3>
+                <p>Hacé que el botón muestre u oculte el cuadro verde. Usá <code>style.display</code> y una variable para saber si está visible o no.</p>
+                <div class="demo-box">
+                    <button id="btnToggle" class="btn btn-coral">Mostrar / Ocultar</button>
+                    <div id="cuadroOculto" class="cuadro-oculto">¡Acá estoy! 👋</div>
+                </div>
+                <button class="btn-ver" onclick="toggleSolucion(4)">Ver solución</button>
+                <pre class="solucion" id="sol4">var estaVisible = false;
+
+document.getElementById("btnToggle").onclick = function() {
+  estaVisible = !estaVisible;
+  var cuadro = document.getElementById("cuadroOculto");
+  cuadro.style.display = estaVisible ? "block" : "none";
+};</pre>
+            </div>
+        </section>
+
+        <!-- Ejercicio 5 -->
+        <section class="card">
+            <h2>Ejercicio 5: Cambiar el color de fondo</h2>
+            <div class="ejercicio">
+                <h3>Consigna</h3>
+                <p>Hacé que cada botón cambie el color de fondo del cuadro. Usá <code>style.backgroundColor</code>.</p>
+                <div class="demo-box cuadro-colores" id="cuadroColores">
+                    <button id="btnRojo" class="btn btn-rojo">Rojo</button>
+                    <button id="btnVerde" class="btn">Verde</button>
+                    <button id="btnAzul" class="btn btn-azul">Azul</button>
+                </div>
+                <button class="btn-ver" onclick="toggleSolucion(5)">Ver solución</button>
+                <pre class="solucion" id="sol5">var cuadro = document.getElementById("cuadroColores");
+
+document.getElementById("btnRojo").onclick = function() {
+  cuadro.style.backgroundColor = "#F0C8C8";
+};
+
+document.getElementById("btnVerde").onclick = function() {
+  cuadro.style.backgroundColor = "#C8F0D8";
+};
+
+document.getElementById("btnAzul").onclick = function() {
+  cuadro.style.backgroundColor = "#C8D8F0";
+};</pre>
+            </div>
+        </section>
+
+        <!-- Ejercicio 6 -->
+        <section class="card">
+            <h2>Ejercicio 6: Agregar items a una lista</h2>
+            <div class="ejercicio">
+                <h3>Consigna</h3>
+                <p>Cuando escriban algo y hagan clic en "Agregar", que aparezca en la lista de abajo. Usá <code>createElement</code>, <code>appendChild</code> y una variable lista para guardar los textos.</p>
+                <div class="demo-box">
+                    <div class="input-row">
+                        <input type="text" id="inputItem" placeholder="Ej: comprar leche">
+                        <button id="btnAgregar" class="btn">Agregar</button>
+                    </div>
+                    <ul id="listaItems" class="lista-items"></ul>
+                </div>
+                <button class="btn-ver" onclick="toggleSolucion(6)">Ver solución</button>
+                <pre class="solucion" id="sol6">var listaItems = [];
+
+document.getElementById("btnAgregar").onclick = function() {
+  var texto = document.getElementById("inputItem").value;
+  if (texto === "") return;
+
+  listaItems.push(texto);
+  var li = document.createElement("li");
+  li.innerHTML = texto;
+  document.getElementById("listaItems").appendChild(li);
+
+  document.getElementById("inputItem").value = "";
+};</pre>
+            </div>
+        </section>
+
+        <!-- Ejercicio 7 -->
+        <section class="card">
+            <h2>Ejercicio 7: Cambiar clase CSS (resaltar)</h2>
+            <div class="ejercicio">
+                <h3>Consigna</h3>
+                <p>Al hacer clic en un botón, que quede "activo" (verde) y el otro no. Usá <code>classList.add</code> y <code>classList.remove</code>.</p>
+                <div class="demo-box">
+                    <button id="opcionA" class="opcion-animo">Opción A</button>
+                    <button id="opcionB" class="opcion-animo">Opción B</button>
+                    <p class="demo-resultado">Seleccionado: <span id="textoOpcion">—</span></p>
+                </div>
+                <button class="btn-ver" onclick="toggleSolucion(7)">Ver solución</button>
+                <pre class="solucion" id="sol7">document.getElementById("opcionA").onclick = function() {
+  document.getElementById("opcionA").classList.add("activo");
+  document.getElementById("opcionB").classList.remove("activo");
+  document.getElementById("textoOpcion").innerHTML = "A";
+};
+
+document.getElementById("opcionB").onclick = function() {
+  document.getElementById("opcionB").classList.add("activo");
+  document.getElementById("opcionA").classList.remove("activo");
+  document.getElementById("textoOpcion").innerHTML = "B";
+};</pre>
+            </div>
+        </section>
+
+        <!-- Ejercicio 8 -->
+        <section class="card">
+            <h2>Ejercicio 8: Validar input vacío</h2>
+            <div class="ejercicio">
+                <h3>Consigna</h3>
+                <p>Si el usuario hace clic en "Enviar" sin escribir nada, mostrá "Por favor escribí algo". Si escribió, mostrá "¡Gracias!". Usá <code>if</code> y <code>.value</code>.</p>
+                <div class="demo-box">
+                    <input type="text" id="inputValidar" placeholder="Escribí un mensaje">
+                    <button id="btnEnviar" class="btn">Enviar</button>
+                    <p id="mensajeValidar" class="mensaje-validar">—</p>
+                </div>
+                <button class="btn-ver" onclick="toggleSolucion(8)">Ver solución</button>
+                <pre class="solucion" id="sol8">document.getElementById("btnEnviar").onclick = function() {
+  var valor = document.getElementById("inputValidar").value;
+  var mensaje = document.getElementById("mensajeValidar");
+
+  if (valor === "") {
+    mensaje.innerHTML = "Por favor escribí algo";
+    mensaje.style.color = "#D08068";
+  } else {
+    mensaje.innerHTML = "¡Gracias!";
+    mensaje.style.color = "#3D8A5A";
+  }
+};</pre>
+            </div>
+        </section>
+
+        <a href="index.html" class="nav-link">← Volver</a>
+        <a href="ejercicios.html" class="nav-link">Ejercicios variables →</a>
+    </div>
+
+    <script src="ejercicios-frontend.js"></script>
+</body>
+</html>
