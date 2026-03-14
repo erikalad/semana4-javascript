@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variables en JavaScript - Ejemplos Básicos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Variables en JavaScript</h1>
+        <p class="subtitle">Ejemplos simples para aprender qué es una variable</p>
+
+        <!-- Ejemplo 1 -->
+        <section class="card">
+            <h2>1. Variable que dice SÍ o NO</h2>
+            <p>Variable: <code>estaConectado</code> — guarda si está conectado (true) o no (false)</p>
+            <button id="btnConexion" class="btn">Conectado</button>
+            <p class="resultado">Estado actual: <span id="textoEstado">Conectado</span></p>
+        </section>
+
+        <!-- Ejemplo 2 -->
+        <section class="card">
+            <h2>2. Otra variable SÍ/NO — muestra sol o luna</h2>
+            <p>Variable: <code>esModoOscuro</code> — si es true muestra luna, si es false muestra sol</p>
+            <button id="btnModo" class="btn btn-coral">Cambiar modo</button>
+            <div class="imagen-container">
+                <div id="iconoSol" class="icono-modo">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#D4A64A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+                </div>
+                <div id="iconoLuna" class="icono-modo" style="display: none;">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#4A5568" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </div>
+            </div>
+            <p class="resultado">Modo actual: <span id="textoModo">Claro (Sol)</span></p>
+        </section>
+
+        <!-- Ejemplo 3 -->
+        <section class="card">
+            <h2>3. Variable con un NÚMERO</h2>
+            <p>Variable: <code>numero</code> — va sumando o restando cuando hacés clic</p>
+            <div class="contador-controls">
+                <button id="btnRestar" class="btn btn-contador btn-restar">−</button>
+                <span id="valorContador">0</span>
+                <button id="btnSumar" class="btn btn-contador btn-sumar">+</button>
+            </div>
+        </section>
+
+        <!-- Ejemplo 4 -->
+        <section class="card card-mensajes">
+            <h2>4. Variable con LISTA de textos</h2>
+            <p>Variable: <code>listaDeMensajes</code> — cada mensaje que agregás se guarda en la lista y aparece abajo con una carita</p>
+            <div class="input-row">
+                <input type="text" id="inputMensaje" placeholder="Escribe un mensaje...">
+                <button id="btnGuardar" class="btn">Agregar</button>
+            </div>
+            <div id="toastsContainer" class="toasts-container"></div>
+        </section>
+
+        <!-- Ejemplo 5 -->
+        <section class="card card-animo">
+            <h2>5. Variable con TEXTO — ¿Cómo te sentís hoy?</h2>
+            <p>Variable: <code>comoSeSiente</code> — guarda lo que elegiste (feliz, bien, regular, etc.)</p>
+            <div class="carita-display">
+                <span id="caritaGrande">😊</span>
+            </div>
+            <div class="opciones-animo">
+                <button type="button" class="opcion-animo activo" data-animo="feliz" data-carita="😊" title="Feliz">😊</button>
+                <button type="button" class="opcion-animo" data-animo="bien" data-carita="🙂" title="Bien">🙂</button>
+                <button type="button" class="opcion-animo" data-animo="regular" data-carita="😐" title="Regular">😐</button>
+                <button type="button" class="opcion-animo" data-animo="mal" data-carita="😔" title="Mal">😔</button>
+                <button type="button" class="opcion-animo" data-animo="muy-mal" data-carita="😢" title="Muy mal">😢</button>
+            </div>
+            <p class="resultado-animo">Te sentís: <span id="textoAnimo">Feliz</span></p>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,299 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Outfit', 'Segoe UI', sans-serif;
+    background: #F5F4F1;
+    min-height: 100vh;
+    padding: 2rem;
+}
+
+.container {
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+h1 {
+    color: #1A1918;
+    text-align: left;
+    margin-bottom: 0.25rem;
+    font-size: 1.625rem;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+}
+
+.subtitle {
+    color: #6D6C6A;
+    font-size: 0.875rem;
+    margin-bottom: 1.5rem;
+}
+
+.card {
+    background: #FFFFFF;
+    border-radius: 16px;
+    padding: 1.25rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 2px 12px rgba(26, 25, 24, 0.08);
+}
+
+.card h2 {
+    color: #1A1918;
+    font-size: 1.125rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.card p {
+    color: #6D6C6A;
+    font-size: 0.8125rem;
+    margin-bottom: 0.75rem;
+}
+
+code {
+    background: #EDECEA;
+    color: #1A1918;
+    padding: 0.15rem 0.4rem;
+    border-radius: 6px;
+    font-family: 'Outfit', monospace;
+    font-size: 0.8125rem;
+}
+
+.btn {
+    background: #3D8A5A;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 0.9375rem;
+    font-weight: 500;
+    font-family: 'Outfit', sans-serif;
+    transition: all 0.2s ease;
+}
+
+.btn:hover {
+    background: #4D9B6A;
+}
+
+.btn:active {
+    transform: scale(0.98);
+}
+
+/* Estilo para botón desconectado */
+.btn.desconectado {
+    background: #D08068;
+}
+
+.btn.desconectado:hover {
+    background: #c06d55;
+}
+
+/* Botón secundario (coral) */
+.btn.btn-coral {
+    background: #D89575;
+}
+
+.btn.btn-coral:hover {
+    background: #D08068;
+}
+
+.resultado {
+    margin-top: 1rem;
+    font-weight: 500;
+    font-size: 0.875rem;
+    color: #6D6C6A;
+}
+
+.resultado span {
+    color: #3D8A5A;
+    font-weight: 600;
+}
+
+.imagen-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    background: #C8F0D8;
+    border-radius: 12px;
+    margin: 1rem 0;
+}
+
+.imagen-container .icono-modo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.imagen-container .icono-modo svg {
+    width: 40px;
+    height: 40px;
+}
+
+.contador-controls {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.contador-controls .btn-contador {
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.contador-controls .btn-restar {
+    background: #EDECEA;
+    color: #1A1918;
+}
+
+.contador-controls .btn-restar:hover {
+    background: #E5E4E1;
+}
+
+.contador-controls .btn-sumar {
+    background: #3D8A5A;
+}
+
+.contador-controls span {
+    font-size: 1.75rem;
+    font-weight: 700;
+    min-width: 3rem;
+    text-align: center;
+    color: #3D8A5A;
+    letter-spacing: -1px;
+}
+
+.input-row {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+input[type="text"] {
+    padding: 0.75rem 1rem;
+    border: 1px solid #E5E4E1;
+    border-radius: 12px;
+    font-size: 0.875rem;
+    font-family: 'Outfit', sans-serif;
+    width: 200px;
+    background: #FAFAF8;
+    color: #1A1918;
+}
+
+input[type="text"]::placeholder {
+    color: #9C9B99;
+}
+
+input[type="text"]:focus {
+    outline: none;
+    border-color: #3D8A5A;
+}
+
+/* Ejemplo 4: Toasts con caritas */
+.toasts-container {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-top: 1rem;
+    min-height: 2rem;
+}
+
+.toast {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 0.75rem;
+    background: #C8F0D8;
+    border-radius: 12px;
+    font-size: 0.875rem;
+    color: #1A1918;
+    animation: toastEntrada 0.3s ease;
+}
+
+.toast .toast-carita {
+    font-size: 1.25rem;
+    flex-shrink: 0;
+}
+
+@keyframes toastEntrada {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Ejemplo 5: ¿Cómo te sentís hoy? */
+.card-animo .carita-display {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+    background: #C8F0D8;
+    border-radius: 20px;
+    margin: 1rem auto;
+}
+
+.card-animo .carita-display span {
+    font-size: 3rem;
+    line-height: 1;
+}
+
+.opciones-animo {
+    display: flex;
+    gap: 0.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 1rem;
+}
+
+.opcion-animo {
+    width: 52px;
+    height: 52px;
+    border: none;
+    border-radius: 100px;
+    background: #EDECEA;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.opcion-animo:hover {
+    background: #E5E4E1;
+    transform: scale(1.05);
+}
+
+.opcion-animo.activo {
+    background: #3D8A5A;
+}
+
+.resultado-animo {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #3D8A5A;
+    text-align: center;
+    margin-top: 0;
+}
+
+.resultado-animo span {
+    font-weight: 600;
+}
